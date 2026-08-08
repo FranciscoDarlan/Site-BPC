@@ -8,21 +8,14 @@ export default function Nav() {
     return (
         <nav className="sticky top-0 z-20 w-full bg-[#86221d] shadow-md">
             <div className="max-w-7xl mx-auto h-14 flex items-center justify-between px-4 md:px-[10%]">
-                <Link to={rotas[0].to} className="text-white uppercase font-bold hover:text-white/60 transition-colors">
-                    {rotas[0].name}
-                </Link>
+                <Link to={rotas[0].to} className="text-white uppercase font-bold">{rotas[0].name}</Link>
 
                 <div className="hidden md:flex flex-row items-center gap-6">
                     {rotas.slice(1).map((link, index) => (
                         link.type === "internal" ? (
-                            <Link key={index} to={link.to} className="text-white uppercase font-bold text-sm hover:text-white/60 transition-colors">
-                                {link.name}
-                            </Link>
+                            <Link key={index} to={link.to} className="text-white uppercase font-bold">{link.name}</Link>
                         ) : (
-                            <a key={index} href={link.to} target="_blank" rel="noreferrer" className="group flex gap-2 items-center text-white uppercase font-bold text-sm hover:text-white/60 transition-colors">
-                                {link.name}
-                                <img className="h-3 w-3 opacity-40 transition-opacity duration-300 group-hover:opacity-100" src="https://img.icons8.com/material-rounded/24/FFFFFF/external-link.png" alt="" />
-                            </a>
+                            <a key={index} href={link.to} target="_blank" rel="noreferrer" className="text-white uppercase font-bold">{link.name}</a>
                         )
                     ))}
                 </div>
@@ -47,10 +40,7 @@ export default function Nav() {
                                         {link.name}
                                     </Link>
                                 ) : (
-                                    <a key={index} href={link.to} target="_blank" rel="noreferrer" className="flex items-center gap-2 text-black uppercase font-bold text-sm border-b border-gray-100 pb-2">
-                                        {link.name}
-                                        <img className="h-2.5 w-2.5" src="https://img.icons8.com/ios-glyphs/30/external-link.png" alt="" />
-                                    </a>
+                                    <a key={index} href={link.to} target="_blank" rel="noreferrer" className="flex items-center gap-2 text-black uppercase font-bold text-sm border-b border-gray-100 pb-2">{link.name}</a>
                                 )
                                 ))}
                             </div>

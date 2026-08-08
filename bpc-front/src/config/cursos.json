@@ -1,0 +1,65 @@
+[
+  {
+    "nome": "APH",
+    "slug": "curso-de-aph",
+    "sobre": "Treinamento essencial de Atendimento Pré-Hospitalar.",
+    "imagem": "/cursos/logoAphcurso.jpg",
+    "preco": 350
+  },
+  {
+    "nome": "NR-33",
+    "slug": "curso-nr-33",
+    "sobre": "Segurança e saúde nos trabalhos em espaços confinados.",
+    "imagem": "/cursos/logonr-33curso.png",
+    "preco": 350
+  },
+  {
+    "nome": "NR-10",
+    "slug": "curso-nr-10",
+    "sobre": "Segurança em instalações e serviços em eletricidade.",
+    "imagem": "/cursos/logonr10.png",
+    "preco": 350
+  },
+  {
+    "nome": "NR-12",
+    "slug": "curso-nr-12",
+    "sobre": "Segurança no trabalho em máquinas e equipamentos.",
+    "imagem": "/cursos/logonr12curso.png",
+    "preco": 150
+  },
+  {
+    "nome": "NR-18",
+    "slug": "curso-nr-18",
+    "sobre": "Segurança e saúde no trabalho na indústria da construção.",
+    "imagem": "/cursos/logonr18curso.png",
+    "preco": 150
+  },
+  {
+    "nome": "NR-20",
+    "slug": "curso-nr-20",
+    "sobre": "Segurança e saúde no trabalho com inflamáveis e combustíveis.",
+    "imagem": "/cursos/logonr20curso.png",
+    "preco": 200
+  },
+  {
+    "nome": "NR-23",
+    "slug": "curso-nr-23",
+    "sobre": "Proteção e combate a incêndios.",
+    "imagem": "/cursos/logonr23curso.png",
+    "preco": 250
+  },
+  {
+    "nome": "NR-6",
+    "slug": "curso-nr-6",
+    "sobre": "Treinamento sobre Equipamentos de Proteção Individual (EPI).",
+    "imagem": "/cursos/logonr6.jpg",
+    "preco": 120
+  },
+  {
+    "nome": "NR-35",
+    "slug": "curso-nr-35",
+    "sobre": "Segurança e saúde no trabalho em altura.",
+    "imagem": "/cursos/NR35curso.png",
+    "preco": 250
+  }
+]

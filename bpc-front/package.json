@@ -1,7 +1,7 @@
 {
   "name": "bpc",
   "private": true,
-  "version": "1.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -11,9 +11,9 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "4.1.18",
-    "react": "19.2.0",
-    "react-dom": "19.2.0",
-    "react-router-dom": "7.18.1",
+    "react": "~19.2.0",
+    "react-dom": "~19.2.0",
+    "react-router-dom": "^7.18.2",
     "tailwindcss": "4.1.18"
   },
   "devDependencies": {
