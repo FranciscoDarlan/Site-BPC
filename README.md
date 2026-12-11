@@ -1,16 +1,48 @@
-# React + Vite
+# BPC — Bombeiro Profissional Civil
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site institucional e catálogo de cursos profissionalizantes para Bombeiro Civil.
 
-Currently, two official plugins are available:
+## ⚙️ Configurações Gerais (`src/config/dados.js`)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Para alterar links, textos e informações do site, edite as variáveis em `src/config/dados.js`:
 
-## React Compiler
+| Variável | Descrição |
+| :--- | :--- |
+| `matricula` | Link principal de matrícula (WhatsApp) |
+| `localizacoes` | Lista de polos e links do Google Maps |
+| `fotos` | Fotos da galeria na página inicial |
+| `perguntas` | Perguntas frequentes (FAQ) |
+| `rotas` | Links do menu de navegação |
+| `rede` | Ícones e links das redes sociais |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📚 Gerenciar Cursos (`src/config/cursos.json`)
 
-## Expanding the ESLint configuration
+Para adicionar, editar ou remover cursos, altere o arquivo `src/config/cursos.json` seguindo este padrão:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```json
+[
+  {
+    "nome": "APH",
+    "slug": "curso-de-aph",
+    "sobre": "Treinamento essencial de Atendimento Pré-Hospitalar.",
+    "imagem": "/cursos/logoAphcurso.jpg",
+    "preco": 350
+  }
+]
+```
+
+> **Dica:** O campo `slug` define a URL do curso (ex.: `/cursos/curso-de-aph`). Use apenas letras minúsculas, números e hífens, sem espaços ou acentos.
+
+## 🖼️ Banners (`public/banner/`)
+
+Para adicionar ou trocar os banners da página inicial, basta colocar as imagens dentro da pasta `public/banner/`. O site carrega todas automaticamente.
+
+## 🚀 Como rodar o projeto
+
+```bash
+# Instalar as dependências
+npm install
+
+# Iniciar em modo de desenvolvimento
+npm run dev
+```
