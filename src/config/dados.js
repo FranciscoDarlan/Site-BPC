@@ -11,6 +11,12 @@ const localizacoes = [
     }
 ]
 
+const fotos = [
+    { src: "/inicial/imagem-esquerda.png", alt: "Treinamento prático Bombeiro Civil" },
+    { src: "/inicial/formados.png", alt: "Alunos formados Bombeiro Civil" },
+    { src: "/inicial/image-direita.jpeg", alt: "Equipe Bombeiro Civil" },
+];
+
 const perguntas = [
     {
         "pergunta": "Onde o Bombeiro Civil formado poderá trabalhar?",
@@ -26,12 +32,10 @@ const perguntas = [
     }
 ];
 
-const numeroZap = "5500000000000";
-
 const rotas = [
-    { name: "Início", to: "/", type: "internal" },
-    { name: "Cursos", to: "/cursos", type: "internal" },
-    { name: "Questões", to: "https://questoes-bpc.vercel.app/index.html", type: "external" },
+    { name: "Início", to: "/" },
+    { name: "Cursos", to: "/cursos" },
+    { name: "Questões", to: "https://questoes-bpc.vercel.app/index.html" },
 ]
 
 const rede = [
@@ -44,8 +48,13 @@ const rede = [
         nome: "Facebook",
         url: "https://www.facebook.com/share/172z7UVXYd",
         icon: "https://img.icons8.com/fluency/48/facebook.png"
+    },
+    {
+        nome: "WhatsApp",
+        url: "https://chat.whatsapp.com/HRbTvEkKlaa9KOBgVWlwAd",
+        icon: "https://img.icons8.com/color/48/whatsapp--v1.png"
     }
 ];
 
 
-export { perguntas, localizacoes, rotas, rede, matricula, numeroZap }
+export { perguntas, localizacoes, rotas, rede, matricula, fotos }
